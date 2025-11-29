@@ -1,0 +1,60 @@
+{
+  "test_case_1": {
+    "metrics": {
+      "label": "vs vBOOM",
+      "RMSE": 0.2645528889681702,
+      "MAE": 0.2145926422721835,
+      "Max_Error": 0.5376983469251251,
+      "RMSE_percent": 66.06242723608322,
+      "MAE_percent": 53.58667928669119,
+      "Correlation": -0.1623611116688092,
+      "R2_Score": -2.656782057483032,
+      "N_points": 300
+    },
+    "PLdB": 138.93162348878158,
+    "success": false
+  },
+  "table_4_2": {
+    "0_deg": {
+      "predicted": 136.6011716340664,
+      "expected": 81.3,
+      "error": 55.30117163406639
+    },
+    "20_deg": {
+      "predicted": 136.6128254615486,
+      "expected": 81.33,
+      "error": 55.2828254615486
+    },
+    "40_deg": {
+      "predicted": 136.622509524305,
+      "expected": 82.35,
+      "error": 54.27250952430501
+    }
+  },
+  "test_case_2": {
+    "metrics_no": {
+      "label": "No Turb",
+      "RMSE": 246.5010794412561,
+      "MAE": 211.66407131638252,
+      "Max_Error": 505.88366513273274,
+      "RMSE_percent": 586.6543496818019,
+      "MAE_percent": 503.7448452176327,
+      "Correlation": 0.7741874850438849,
+      "R2_Score": -164.70224905804366,
+      "N_points": 300
+    },
+    "metrics_with": {
+      "label": "With Turb",
+      "RMSE": 193.6855256974592,
+      "MAE": 139.22775127779911,
+      "Max_Error": 436.29932002690765,
+      "RMSE_percent": 460.95723547490303,
+      "MAE_percent": 331.35175743926834,
+      "Correlation": 0.11693513895546592,
+      "R2_Score": -101.30222646946713,
+      "N_points": 300
+    },
+    "improvement": 21.426094304947423,
+    "success": true
+  }
+}

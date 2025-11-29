@@ -1,0 +1,80 @@
+{
+  "project_info": {
+    "name": "Sonic Boom Propagation Analysis",
+    "version": "2.0.0",
+    "author": "Senior Data Scientist"
+  },
+  
+  "data_files": {
+    "csv_data": "improved_csv_data.txt",
+    "output_pdf": "sonic_boom_complete_report.pdf",
+    "output_json": "sonic_boom_results.json",
+    "output_summary": "sonic_boom_summary.txt"
+  },
+  
+  "test_cases": {
+    "case_1": {
+      "enabled": true,
+      "name": "JAXA Wing Body",
+      "mach": 1.42,
+      "altitude_start": 5800,
+      "altitude_end": 0
+    },
+    
+    "table_4_2": {
+      "enabled": true,
+      "name": "Azimuth Angle Validation",
+      "azimuth_angles": [0, 20, 40],
+      "expected_PLdB": {
+        "0_deg": {"vBOOM": 81.30, "muBOOM": 80.67},
+        "20_deg": {"vBOOM": 81.33, "muBOOM": 78.06},
+        "40_deg": {"vBOOM": 82.35, "muBOOM": 80.14}
+      }
+    },
+    
+    "case_2": {
+      "enabled": true,
+      "name": "JAXA D-SEND with Turbulence",
+      "mach": 1.4,
+      "altitude_start": 500,
+      "altitude_end": 0
+    }
+  },
+  
+  "atmospheric": {
+    "type": "ISA_standard",
+    "humidity": 0.3,
+    "ground_reflection": 1.9,
+    "ray_points": 250
+  },
+  
+  "numerical": {
+    "burgers_steps": 200,
+    "crank_nicolson_alpha": 0.5,
+    "cfl_safety": 0.8,
+    "interpolation": "cubic"
+  },
+  
+  "turbulence": {
+    "intensity": 0.15,
+    "outer_scale_L0": 40.0,
+    "sigma_wind": 0.6,
+    "sigma_temperature": 0.1,
+    "n_fourier_modes": 400
+  },
+  
+  "validation": {
+    "rmse_target_percent": 5.0,
+    "mae_target_percent": 3.0,
+    "correlation_min": 0.85,
+    "pldb_error_max": 3.0
+  },
+  
+  "output_options": {
+    "generate_pdf": true,
+    "generate_json": true,
+    "generate_txt_summary": true,
+    "verbose": true,
+    "plot_dpi": 300
+  }
+}
